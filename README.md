@@ -11,7 +11,7 @@ https://chrisrice.github.io/device?apName=Wispr-E44D05&password=gobadgers
         "apps": [],
         "details": [
           {
-            "appID": "Z5GXLHSZ6G.com.MPR.BadgerImageClient4",
+            "appID": "Z5GXLHSZ6G.com.MPR.WisprApp",
             "paths": ["/device*"]
           }
          ]
