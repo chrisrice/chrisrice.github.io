@@ -3,6 +3,10 @@
     "apps": [],
     "details": [
       {
+        "appID": "2WXX6VUQUJ.com.WiscMed.WisprApp",
+        "paths": ["/device*"]
+      },
+      {
         "appID": "Z5GXLHSZ6G.com.MPR.WisprApp",
         "paths": ["/device*"]
       }
