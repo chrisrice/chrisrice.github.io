@@ -11,6 +11,10 @@ https://chrisrice.github.io/device?apName=Wispr-E44D05&password=gobadgers
         "apps": [],
         "details": [
           {
+            "appID": "2WXX6VUQUJ.com.WiscMed.WisprApp",
+            "paths": ["/device*"]
+          },
+          {
             "appID": "Z5GXLHSZ6G.com.MPR.WisprApp",
             "paths": ["/device*"]
           }
@@ -47,6 +51,6 @@ with our app store page.
 
 #### Important Notes 
 * See SceneDelegate.swift, "scene" functions for code that handles the incoming APName and password parameters.
-* The app also requires the "Associated Domains" capability, configured with the domain "applinks:chrisrice.github.io?mode=developer". See target settings, Signing and Capabilities for this config
-* The "mode=developer" parameter allows use of github, which might not provide JSON format as apple is looking for.  development mode is format-friendlier
-* This mode requires the phone setting "Developer->Associated Domains Development" to be checked.  In production with a real website, we should remove mode=developer and shouldn't need to switch the developer iPhone setting.
+* The first appID (team 2WXX6VUQUJ, bundle com.WiscMed.WisprApp) is the TestFlight / App Store build. The second is the older development build, kept so diawi / Xcode installs still open from the tag.
+* The app also requires the "Associated Domains" capability, configured with the domain "applinks:chrisrice.github.io" (no "?mode=developer", which only works on development-signed builds). See target settings, Signing and Capabilities for this config
+* GitHub Pages serves this file as application/octet-stream, but Apple's CDN accepts it: https://app-site-association.cdn-apple.com/a/v1/chrisrice.github.io shows what Apple currently has cached (it refreshes about hourly). Devices read it from Apple's CDN when the app is installed.
